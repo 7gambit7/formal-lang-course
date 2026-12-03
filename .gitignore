@@ -148,3 +148,7 @@ _minted-presentation/
 
 # MacOS
 .DS_Store
+
+# ANTLR jar and parser sources produced by scripts/generate_parser.py
+.antlr/
+project/gql/antlr/
